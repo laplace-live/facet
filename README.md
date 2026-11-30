@@ -367,4 +367,4 @@ the original design belongs to Mixmax.
 
 ## License
 
-MIT
+Apache-2.0
